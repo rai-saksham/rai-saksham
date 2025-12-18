@@ -5,8 +5,8 @@
 ## 📌 About Me  
 I’m a **recent MSc Artificial Intelligence graduate (Distinction) from the University of Surrey**, with expertise in **Machine Learning, Computer Vision, Natural Language Processing, and AI-driven solutions**. Passionate about building **AI-powered applications**, I thrive on solving real-world problems with technology.  
 
-### 🔬 Currently Working On  
-🔹 **EyeCheck** – A web-based AI-powered **eye testing application** that helps users determine their eyeglass prescription by analyzing screen-to-eye distance and visual acuity.  
+<!--### 🔬 Currently Working On  
+🔹 **EyeCheck** – A web-based AI-powered **eye testing application** that helps users determine their eyeglass prescription by analyzing screen-to-eye distance and visual acuity.  -->
 
 ### 💼 Previously Worked On  
 ✔ **3D Gaussian Splatting for Crime Scene Investigation** – Developed an advanced AI-based **3D reconstruction tool** for forensic applications, integrating AI with Unity for real-time scene rendering.  
