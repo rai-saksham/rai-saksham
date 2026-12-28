@@ -1,6 +1,6 @@
 ## 👋 Hi there, I'm Saksham Rai  
 
-🚀 **AI & Software Engineer | Recent MSc AI Graduate (Distinction) | Machine Learning | Computer Vision | NLP**  
+🚀 **AI & Software Engineer | MSc AI Graduate (Distinction) | Machine Learning | Computer Vision | NLP**  
 
 ## 📌 About Me  
 I’m a **recent MSc Artificial Intelligence graduate (Distinction) from the University of Surrey**, with expertise in **Machine Learning, Computer Vision, Natural Language Processing, and AI-driven solutions**. Passionate about building **AI-powered applications**, I thrive on solving real-world problems with technology.  
