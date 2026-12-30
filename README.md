@@ -3,12 +3,13 @@
 🚀 **AI & Software Engineer | MSc AI Graduate (Distinction) | Machine Learning | Computer Vision | NLP**  
 
 ## 📌 About Me  
-I’m a **recent MSc Artificial Intelligence graduate (Distinction) from the University of Surrey**, with expertise in **Machine Learning, Computer Vision, Natural Language Processing, and AI-driven solutions**. Passionate about building **AI-powered applications**, I thrive on solving real-world problems with technology.  
+I’m a **MSc Artificial Intelligence graduate (Distinction) from the University of Surrey**, with expertise in **Machine Learning, Computer Vision, Natural Language Processing, and AI-driven solutions**. Passionate about building **AI-powered applications**, I thrive on solving real-world problems with technology.  
 
 <!--### 🔬 Currently Working On  
 🔹 **EyeCheck** – A web-based AI-powered **eye testing application** that helps users determine their eyeglass prescription by analyzing screen-to-eye distance and visual acuity.  -->
 
 ### 💼 Previously Worked On  
+✔ **AskMyDocs** – Upload PDFs, ask questions in chat, and get answers drawn from those documents, with document and page citations, or an "I don't know" when the system can't support an answer.
 ✔ **3D Gaussian Splatting for Crime Scene Investigation** – Developed an advanced AI-based **3D reconstruction tool** for forensic applications, integrating AI with Unity for real-time scene rendering.  
 ✔ **NLP-Based Scientific Abbreviation Detection** – Built an **NLP model** using BERT and CRF-LSTM to expand scientific abbreviations, improving accessibility in research.  
 ✔ **YOLO-Based Military Aircraft Detection** – Created a **real-time detection model** to classify military aircraft using YOLOv8 and deep learning.  
