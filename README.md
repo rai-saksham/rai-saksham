@@ -17,7 +17,7 @@ I’m a **MSc Artificial Intelligence graduate (Distinction) from the University
 
 ✔ [**NLP-Based Scientific Abbreviation Detection**](https://github.com/rai-saksham/NLP-Abbreviation-Detection-Web-Service) – Built an **NLP model** using BERT and CRF-LSTM to expand scientific abbreviations, improving accessibility in research. 
 
-✔ **YOLO-Based Military Aircraft Detection** – Created a **real-time detection model** to classify military aircraft using YOLOv8 and deep learning.  
+✔ [**YOLO-Based Military Aircraft Detection**](https://github.com/rai-saksham/Aircraft-Classification-using-YOLOv8) – Created a **real-time detection model** to classify military aircraft using YOLOv8 and deep learning.  
 
 ✔ **Fine-Grained Knife Classification using CNNs** – Developed **AI-driven object classification models** to enhance weapon identification in security applications.  
 
