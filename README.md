@@ -9,8 +9,10 @@ I’m a **MSc Artificial Intelligence graduate (Distinction) from the University
 🔹 **EyeCheck** – A web-based AI-powered **eye testing application** that helps users determine their eyeglass prescription by analyzing screen-to-eye distance and visual acuity.  -->
 
 ### 💼 Previously Worked On  
-✔ **AskMyDocs**(https://github.com/rai-saksham/askmydocs) – Upload PDFs, ask questions in chat, and get answers drawn from those documents, with document and page citations, or an "I don't know" when the system can't support an answer.
-Live demo : **Live demo:** https://askmydocsproject.streamlit.app/ .
+✔ [**AskMyDocs**](https://github.com/rai-saksham/askmydocs) – Upload PDFs, ask questions in chat, and get answers drawn from those documents, with document and page citations, or an "I don't know" when the system can't support an answer.
+
+**Live demo:** https://askmydocsproject.streamlit.app/
+
 ✔ **3D Gaussian Splatting for Crime Scene Investigation** – Developed an advanced AI-based **3D reconstruction tool** for forensic applications, integrating AI with Unity for real-time scene rendering.  
 ✔ **NLP-Based Scientific Abbreviation Detection** – Built an **NLP model** using BERT and CRF-LSTM to expand scientific abbreviations, improving accessibility in research.  
 ✔ **YOLO-Based Military Aircraft Detection** – Created a **real-time detection model** to classify military aircraft using YOLOv8 and deep learning.  
