@@ -10,8 +10,10 @@ I’m a **MSc Artificial Intelligence graduate (Distinction) from the University
 
 ### 💼 Previously Worked On  
 ✔ [**AskMyDocs**](https://github.com/rai-saksham/askmydocs) – Upload PDFs, ask questions in chat, and get answers drawn from those documents, with document and page citations, or an "I don't know" when the system can't support an answer.
-
 **Live demo:** https://askmydocsproject.streamlit.app/
+
+✔ [**DocAgent**](https://github.com/rai-saksham/docagent) - A research agent that answers multi-step questions over your PDFs *and* the web: it plans, picks tools (document search, web search, calculator, summarise/compare, report writer), shows every step it takes, and cites its sources — or says it couldn't verify the answer.
+**Live demo:** https://docagentproject.streamlit.app/
 
 ✔ [**3D Gaussian Splatting for Crime Scene Investigation**](https://github.com/rai-saksham/3D-CrimeScene-Reconstruction) – Developed an advanced AI-based **3D reconstruction tool** for forensic applications, integrating AI with Unity for real-time scene rendering.  
 
